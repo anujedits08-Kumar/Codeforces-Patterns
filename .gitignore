@@ -1,0 +1,12 @@
+# IntelliJ IDEA compiled output and project settings
+out/
+.idea/
+*.class
+
+# Dev-C++ compiled binaries
+*.exe
+*.out
+*.obj
+
+# Python cache
+__pycache__/
